@@ -1,0 +1,41 @@
+[package]
+name = "hierarchical-mcmc"
+version = "0.1.0"
+edition = "2021"
+description = "Sampling and Point Estimation for Three-Level Hierarchical Model in Rust"
+authors = ["Hierarchical MCMC Contributors"]
+license = "MIT"
+
+[dependencies]
+# Random number generation and distributions
+rand = "0.8"
+rand_distr = "0.4"
+rand_chacha = "0.3"
+
+# Linear algebra
+ndarray = "0.15"
+ndarray-rand = "0.14"
+
+# CSV parsing
+csv = "1.3"
+serde = { version = "1.0", features = ["derive"] }
+
+# Progress bar
+indicatif = "0.17"
+
+# Command line parsing
+clap = { version = "4.4", features = ["derive"] }
+
+# Special functions (for gamma function, etc.)
+statrs = "0.16"
+
+[dev-dependencies]
+tempfile = "3"
+
+[[bin]]
+name = "gibbs"
+path = "src/bin/gibbs.rs"
+
+[[bin]]
+name = "mcem"
+path = "src/bin/mcem.rs"

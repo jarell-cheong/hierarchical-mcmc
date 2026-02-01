@@ -1,0 +1,5 @@
+# Output directories
+output_rust/
+
+# Rust build artifacts
+rust_src/target/
