@@ -1,0 +1,56 @@
+Loading required package: coda
+Loading required package: MASS
+##
+## Markov Chain Monte Carlo Package (MCMCpack)
+## Copyright (C) 2003-2026 Andrew D. Martin, Kevin M. Quinn, and Jong Hee Park
+##
+## Support provided by the U.S. National Science Foundation
+## (Grants SES-0350646 and SES-0350613)
+##
+=== AGI Emergence Forecast ===
+Loaded 500 historical observations
+Fitting hierarchical state-space model...
+
+
+=== Fitted Model Parameters ===
+Autoregressive coefficient (gamma): 0.9319 
+State standard deviations (sigma):
+  State 1: 1.5436 
+  State 2: 2.1992 
+  State 3: 4.3172 
+  Observation: 1.1195 
+
+Transition matrix (tau):
+       [,1]   [,2]   [,3]
+[1,] 0.3501 0.4157 0.2342
+[2,] 0.4010 0.3625 0.2364
+[3,] 0.1027 0.0941 0.8032
+
+=== Generating Forecast ===
+Simulating 1000 paths for 100 periods ahead...
+
+=== AGI EMERGENCE FORECAST ===
+Analysis based on 500 historical time periods
+Forecasting 100 periods ahead
+
+Probability of AGI emergence in next 100 periods: 29.5 %
+
+Expected time to AGI (conditional on emergence):
+  Median: 55 periods from now
+  Mean: 55.2 periods from now
+  25th percentile: 30.5 periods
+  75th percentile: 79 periods
+
+Interpretation (assuming 1 period ≈ 1 year):
+  Most likely AGI emergence: ~ 2081 
+  Expected emergence year: ~ 2081 
+  95% confidence interval:  2038 - 2124 
+
+Generating forecast visualization...
+Warning message:
+Using `size` aesthetic for lines was deprecated in ggplot2 3.4.0.
+ℹ Please use `linewidth` instead. 
+Saved forecast plot to figures/agi_forecast.png
+Saved state distribution plot to figures/agi_state_forecast.png
+
+=== Forecast Complete ===
