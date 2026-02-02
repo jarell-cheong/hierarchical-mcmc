@@ -14,10 +14,10 @@
 # Go workspace file
 go.work
 
-# Build artifacts
-hierarchical-mcmc
-gibbs-sampler
-mcem
+# Build artifacts (in root directory only)
+/hierarchical-mcmc
+/gibbs-sampler
+/mcem
 
 # Output directory
 output/
