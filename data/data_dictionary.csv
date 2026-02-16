@@ -1,0 +1,7 @@
+variable,type,description,range,source
+x,numeric,Observed time series values from the three-level hierarchical state-space model,"approximately [-27, 24]",obs.csv
+z,numeric (hidden),Latent continuous hidden variable following AR(1) dynamics conditional on regime,real-valued,model
+I,integer (hidden),Hidden Markov chain state indicating the active regime,"{1, 2, ..., d}",model
+T,matrix (parameter),Transition probability matrix for the hidden Markov chain I,"each row sums to 1, entries in [0,1]",estimated
+gamma,numeric (parameter),Autoregressive coefficient for the latent process z,"(-1, 1)",estimated
+sigma_squared,numeric vector (parameter),Variance parameters for each regime and observation noise,"(0, Inf)",estimated
