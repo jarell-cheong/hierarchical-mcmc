@@ -1,0 +1,50 @@
+# R project files
+.Rproj.user/
+.Rhistory
+.Rdata
+.RData
+.Ruserdata
+*.Rproj
+
+# Session files
+.httr-oauth
+.DS_Store
+
+# Output files
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.eps
+
+# Compiled R files
+*.Rout
+*.Rout.fail
+
+# Packrat / renv
+packrat/
+renv/
+renv.lock
+
+# Byte-compiled files
+*.pyc
+__pycache__/
+
+# OS files
+Thumbs.db
+.DS_Store
+.Spotlight-V100
+.Trashes
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
